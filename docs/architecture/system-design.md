@@ -298,4 +298,4 @@ Somente em push na `master`: publica `ghcr.io/yudikojima/statement-importer-{api
 
 ### README (entregável de portfólio)
 
-Em inglês (`docs/` e ADRs seguem em português). Badge do CI → problema → GIF da demo → diagrama Mermaid → `docker compose up` → tabela de medições → decisões (links para os ADRs) → como rodar as provas → como regravar a demo. O GIF é gerado por `tools/demo/record.sh`, ferramenta manual fora do CI.
+`README.md` em português e `README.en.md` em inglês, com o mesmo conteúdo e link entre os dois (`docs/` e ADRs só em português). Badge do CI → problema → GIF da demo → diagrama Mermaid → `docker compose up` → tabela de medições → decisões (links para os ADRs) → como rodar as provas → como regravar a demo. O GIF é gerado por `tools/demo/record.sh`, ferramenta manual fora do CI.
