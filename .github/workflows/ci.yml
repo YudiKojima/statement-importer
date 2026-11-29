@@ -101,8 +101,9 @@ jobs:
       - name: Trivy — gate (CRITICAL com correção)
         run: |
           for svc in api worker migrator proxy; do
-            docker run --rm -e TRIVY_DB_REPOSITORY -e TRIVY_JAVA_DB_REPOSITORY -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache "$TRIVY_IMAGE" \
-              image --quiet --severity CRITICAL --ignore-unfixed --exit-code 1 "ghcr.io/yudikojima/statement-importer-$svc:local"
+            docker run --rm -e TRIVY_DB_REPOSITORY -e TRIVY_JAVA_DB_REPOSITORY -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache \
+              -v "$PWD/.trivyignore:/.trivyignore:ro" "$TRIVY_IMAGE" \
+              image --quiet --severity CRITICAL --ignore-unfixed --ignorefile /.trivyignore --exit-code 1 "ghcr.io/yudikojima/statement-importer-$svc:local"
           done
 
       - name: Diagnóstico
