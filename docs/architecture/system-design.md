@@ -294,7 +294,7 @@ Em todo push e PR:
 3. `docker compose up -d --wait`, `proofs/run-all.sh`; tamanhos das imagens e tempos de 1 vs 3 workers no **job summary**.
 4. Trivy em `api` e `worker`, comparados com builds de referência na imagem padrão (target `reference` em cada Dockerfile: publish sem AOT sobre `aspnet:10.0` para a api e `runtime:10.0` para o worker) → contagem de CVEs no job summary. A referência só é buildada no CI e nunca publicada.
 
-Somente em push na `master`: publica `ghcr.io/yudikojima/statement-importer-{api,worker,migrator,proxy}` com tags `sha-<curto>` e `latest`. O gate do Trivy falha só com CVE `CRITICAL` com correção disponível ([ADR 0007](decisions/0007-provas-executaveis-contra-o-stack-real.md)).
+Somente em push na `master`: publica `ghcr.io/yudikojima/statement-importer-{api,worker,migrator,proxy}` com tags `sha-<curto>` e `latest`. O gate do Trivy falha só com CVE `CRITICAL` com correção disponível ([ADR 0007](decisions/0007-provas-executaveis-contra-o-stack-real.md)), salvo exceções com justificativa e prazo no `.trivyignore` ([ADR 0009](decisions/0009-excecoes-do-trivy-com-prazo.md)).
 
 ### README (entregável de portfólio)
 

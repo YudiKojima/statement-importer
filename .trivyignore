@@ -1,0 +1,9 @@
+# Exceções do gate do Trivy (ADR 0009). Toda entrada tem justificativa e prazo (exp:);
+# vencido o prazo, a CVE volta a derrubar o gate.
+
+# nginx 1.30.6 da nginxinc/nginx-unprivileged:1.30-alpine; correção na 1.30.7, ainda sem imagem.
+# O docker/nginx.conf não usa mail proxy, HTTP/2 nem HTTP/3 (só listen 8080 em HTTP/1.1).
+CVE-2026-113425 exp:2026-12-13
+CVE-2026-121810 exp:2026-12-13
+CVE-2026-123007 exp:2026-12-13
+CVE-2026-123633 exp:2026-12-13

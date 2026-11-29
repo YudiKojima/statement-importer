@@ -23,6 +23,7 @@ Ao tomar uma decisão que afeta mais de um arquivo ou que alguém poderia questi
 | [0006](0006-papeis-de-banco-com-privilegio-minimo.md) | Papéis de banco com privilégio mínimo: superusuário só no bootstrap |
 | [0007](0007-provas-executaveis-contra-o-stack-real.md) | Provas executáveis em bash contra o stack real; Trivy comparativo |
 | [0008](0008-proxy-como-unica-borda.md) | Proxy nginx como única borda: estáticos do Blazor e `/api` na mesma origem |
+| [0009](0009-excecoes-do-trivy-com-prazo.md) | Exceções do gate do Trivy em `.trivyignore`, com justificativa e prazo |
 
 ## Template
 
